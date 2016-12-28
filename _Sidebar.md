@@ -2,7 +2,7 @@
   - Installation
   - Required Plugins
   - Default Configurations
-    - Config.yml
+    - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - JailSettings.yml
 
 
