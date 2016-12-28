@@ -10,7 +10,7 @@ Arrest Records SQL Table:
 | Last_Check | Last status change of the player |
 | Last_Arrest | Last date the player was arrested |
 | Last_Escape | Last time the player escaped from jail |
-| Last_Jail | Last jail the player was sent to (Name) |
+| Last_Jail | Last jail the player was sent to (UUID) |
 | Highest_Bounty | Highest bounty this player has had |
 | Total_Bounty | Total bounty the player has accumulated |
 
