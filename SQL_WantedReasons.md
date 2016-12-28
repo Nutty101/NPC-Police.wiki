@@ -13,4 +13,4 @@ Wanted Reasons SQL Table:
 | Last_OffenseDate | Last Date the offense occurred |
 
 
-## This supports a date range, as I am grouping attacks on players / NPCs. If the player murders the NPC/Player, this offense will be removed and converted to a murder (The bounty will also include the amount for the murder + all damage bounty)
+### This supports a date range, as I am grouping attacks on players / NPCs. If the player murders the NPC/Player, this offense will be removed and converted to a murder (The bounty will also include the amount for the murder + all damage bounty)
