@@ -5,13 +5,13 @@
     - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - [JailSettings.yml](https://github.com/Nutty101/NPC-Police/wiki/JailSettings.yml)
 
-Command References:   
+Command References:
   - Global settings   
   - World settings   
   - Jail setup & settings   
   - NPC settings   
 
-Tutorials:   
+Tutorials:
   - Basic jail tutorial   
   - Advanced jail tutorial   
   - NPC guard tutorials   
