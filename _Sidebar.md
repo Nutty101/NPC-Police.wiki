@@ -1,6 +1,6 @@
 [General Information](https://github.com/Nutty101/NPC-Police/wiki)
   - Installation
-  - Required Plugins
+  - [Required Plugins](https://github.com/Nutty101/NPC-Police/wiki/Required-Plugins)
   - Default Configurations
     - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - [JailSettings.yml](https://github.com/Nutty101/NPC-Police/wiki/JailSettings.yml)
