@@ -1,0 +1,10 @@
+Wanted Reasons SQL Table:
+
+| Column Name | Column Description |
+| --- | --- | --- |
+| Player_ID  | UUID of a minecraft player |
+| Wanted_Reason | Reason the player is wanted for |
+| Target_Player | UUID of the player that was attacked |
+| Target_NPC | NPC ID of the NPC was that was attacked |
+| Bounty_Awarded | Total bounty awarded for this incident |
+| OffenseDate | Date the offense occurred |
