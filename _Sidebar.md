@@ -4,13 +4,17 @@
   - Default Configurations
     - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - [JailSettings.yml](https://github.com/Nutty101/NPC-Police/wiki/JailSettings.yml)
-  - Arrest Record Information  
 
 **Command References:**
   - Global settings   
   - World settings   
   - Jail setup & settings   
   - NPC settings   
+
+**Tutorials:**
+  - Basic jail tutorial   
+  - Advanced jail tutorial   
+  - NPC guard tutorials   
 
 **Worldguard Flags:**
   - np-jailcell   
@@ -23,10 +27,9 @@
   - objectives
   - conditions
 
-**Tutorials:**
-  - Basic jail tutorial   
-  - Advanced jail tutorial   
-  - NPC guard tutorials   
+**Leader Heads Support:**
+  - Jail Statistics
+  - Player Statistics
 
 **Database Tables:**
   - [Arrest Records](https://github.com/Nutty101/NPC-Police/wiki/SQL_ArrestRecords)
