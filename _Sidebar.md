@@ -15,6 +15,7 @@ Worldguard Flags:
   - np-jailcell   
   - np-noarrest   
   - np-pvpmonitored   
+  - np-theftmonitor
 
 BetonQuest Integration:
   - events
