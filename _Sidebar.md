@@ -17,10 +17,10 @@
   - NPC guard tutorials   
 
 **Worldguard Flags:**
-  - np-jailcell   
-  - np-noarrest   
-  - np-pvpmonitored   
-  - np-theftmonitor
+  - [np-jailcell](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)
+  - [np-noarrest](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)   
+  - [np-pvpmonitored](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)   
+  - [np-theftmonitor](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)
 
 **BetonQuest Integration:**
   - events
