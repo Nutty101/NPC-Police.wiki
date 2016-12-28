@@ -3,7 +3,7 @@ Jail Stats table information
 
 | Column Name | Column Description |
 | --- | --- | --- |
-| JailName  | name of the jail |
+| Jail_ID  | Unique Jail ID |
 | Total_Incarcerated | # of times players have been locked up in this jail |
 | Total_Seconds_Served | Total number of seconds served in this jail |
 | Total_Escapes | Total number of times players have escaped this jail |
