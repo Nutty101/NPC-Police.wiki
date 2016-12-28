@@ -31,10 +31,16 @@ world:
       delay: 0.3
   jails:
     spawnjail:
+      id: 00000000-0000-0000-0000-000000000000
       name: Spawn City Jail
       region: jail_regionname
-      bounties:
+      bounty:
         escaped_bounty: 5500
+      times:
+        jailed_bounty: -25
+      player_notices:
+        escaped:
+          distance: 250
       event_commands:
         player_arrested: []
         player_escaped: []
