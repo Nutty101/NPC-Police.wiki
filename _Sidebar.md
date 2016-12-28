@@ -16,6 +16,11 @@ Worldguard Flags:
   - np-noarrest   
   - np-pvpmonitored   
 
+BetonQuest Integration:
+  - events
+  - objectives
+  - conditions
+
 Tutorials:
   - Basic jail tutorial   
   - Advanced jail tutorial   
