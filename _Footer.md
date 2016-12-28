@@ -1,0 +1,1 @@
+[Wiki Home](https://github.com/Nutty101/NPC-Police/wiki) | [Spigot Resource](https://www.spigotmc.org/resources/npc-police.9553/) | [Other Plugins](https://www.spigotmc.org/resources/authors/nutty101.74812/)
