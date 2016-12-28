@@ -4,6 +4,7 @@
   - Default Configurations
     - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - [JailSettings.yml](https://github.com/Nutty101/NPC-Police/wiki/JailSettings.yml)
+  - [Permissions](https://github.com/Nutty101/NPC-Police/wiki/PermissionsList)
 
 **Command References:**
   - Global settings   
