@@ -11,6 +11,11 @@ Command References:
   - Jail setup & settings   
   - NPC settings   
 
+Worldguard Flags:   
+  - np-jailcell   
+  - np-noarrest   
+  - np-pvpmonitored   
+
 Tutorials:
   - Basic jail tutorial   
   - Advanced jail tutorial   
