@@ -1,3 +1,10 @@
-General Information
-***
+[General Information](https://github.com/Nutty101/NPC-Police/wiki)
+  - Installation
+  - Required Plugins
+  - Default Configurations
+    - Config.yml
+    - JailSettings.yml
+
+
+[Command References](https://github.com/Nutty101/NPC-Police/wiki/Commands)
 
