@@ -11,10 +11,18 @@
     - [World Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Perms_WorldCommands)
 
 **Command References:**
-  - Global settings   
-  - World settings   
-  - Jail setup & settings   
-  - NPC settings   
+  - [User Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_Users)
+  - [Admin Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_Admin)
+  - [NPC Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_NPCconfig)
+  - [Jail Setup Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_JailSetup)
+  - World based setting's
+    - [Group defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_GroupDefaults)
+    - [Jail defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_JailDefaults)
+    - [Bounty defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_BountyDefaults)
+    - [Time defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_TimeDefaults)
+    - [NPC defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_NPCDefaults)
+    - [Notice defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_NoticeDefaults)
+    - [Command defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_CommandDefaults)
 
 **Tutorials:**
   - Basic jail tutorial   
