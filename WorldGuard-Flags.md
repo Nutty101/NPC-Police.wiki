@@ -6,9 +6,41 @@
 ### np-noarrest
    This flag will define a region as no arrests. The NPCs will not alert guards, and no bounties will be added in this region. This counters the config setting for **protect_only_assigned: false** in the [config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml) file.
 
-### np-pvpmonitored
+### np-mon-pvp
    This flag will tag an area as PVP monitored, assign this to __global__ if you wish to enable this for an entire world.  When players PVP and a guard is in range, they will gain a bounty level. The player attacking will be warned by the closest guard, then if they continue they will be wanted and have a bounty assessed to them. The player being attacked will get the same, single hit = warning, continued fighting will result in a bounty.   
 - I am going to work on this a bit more down the road to allow a player to fight back and not be arrested as long as the initiating player is still attacking them.
 
-### np-theftmonitor
-   This will monitor chests, and picture frames. If they are in a region flagged with this the plugin will tag them as a thief as long as they are in sight of an NPC. 
+### np-mon-murder
+   This flag will flag are area so that any murders in it will not get any bounty or wanted status. Useful if you want 
+to have a region for a whole area but allow a PVP pit without the guards interacting.
+
+### np-mon-assault
+   Sets an area to not be monitored for assaults. NPC guards will not react to anyone assaulting NPCs here.
+
+### np-af
+   Sets an area to auto flag users who entire it with a wanted status. This can be stacked with requiresight to only assign that status if an NPC can see the player.
+
+### np-af-bounty
+   Sets the bounty to assign to the player when they are autoflagged in a region.
+
+### np-af-requiresight
+   Toggles if an area flagged as af (Auto flag) requires an NPC to have sight of the player.  Good for thief missions, etc
+
+### np-af-caught
+   A message to say to a player when they are flagged by the region.  Variables work in this message.
+
+### np-bnty-damage
+   How much bounty to assign to a user for damage to an NPC in the region. Overrides all other defaults
+
+### np-bnty-pvp
+   How much bounty to assign to a user for PVP damage to another player in the region. Overrides all other defaults
+
+### np-bnty-murder
+   How much bounty to assign to a user for murdering another player or NPC in the region. Overrides all other defaults
+
+### np-bnty-escaped
+   How much bounty to add or subtract per second when a user has a status of escaped in the region. Overrides all other defaults
+
+### np-bnty-wanted
+   How much bounty to add or subtract per second when a user has a status of wanted in the region. Overrides all other defaults
+
