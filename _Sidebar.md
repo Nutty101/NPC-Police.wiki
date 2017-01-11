@@ -63,7 +63,7 @@
   - [npstats-rarrests](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
   - [npstats-rescapes](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
 
-**API Classes & Methods**
+**API Classes & Methods**   
   Classes:   
   - [PlayerManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
   - [JailManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
