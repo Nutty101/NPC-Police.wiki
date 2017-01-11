@@ -64,18 +64,18 @@
   - [npstats-rescapes](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
 
 **API Classes & Methods**   
-  Classes:   
-  - [PlayerManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
-  - [JailManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
-  - [Manager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)   
+  - Classes:   
+    - [PlayerManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
+    - [JailManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
+    - [Manager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)   
    
-  Events:
-  - [BountyChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
-  - [NPCAssaultEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
-  - [NPCMurderedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
-  - [PlayerMurderedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
-  - [PlayerSpottedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
-  - [StatusChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+  - Events:
+    - [BountyChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+    - [NPCAssaultEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+    - [NPCMurderedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+    - [PlayerMurderedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+    - [PlayerSpottedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
+    - [StatusChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
  
 **Database Tables:**
   - [Arrest Records](https://github.com/Nutty101/NPC-Police/wiki/SQL_ArrestRecords)
