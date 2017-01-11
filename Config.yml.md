@@ -5,6 +5,18 @@
 # Default language to use for the plugin.  en-default is the file that is wrote out by the plugin each startup. You can however copy that file to a new one aka sp-mx for spanish-mexico and then edit that. Put sp-mx after language and it will use that language for the plugin.
 language: en_def
 
+##########################################################
+# Database connection information  (DBType = sqlite,mysql)
+##########################################################
+database:
+  type: sqlite
+  name: somedatabasename
+  port: 3306
+  host: 127.0.0.1
+  login: login
+  password: password
+  table_prefix: npcpolice
+
 #################################################
 # GUI Configuration
 #################################################
@@ -46,6 +58,7 @@ global_settings:
     wanted_bounty: 0
     outofcell_day: 0
     outofcell_night: 0
+
   npc:
     max_warning_damage: 3
     max_distance_guard: 25
@@ -63,6 +76,9 @@ global_settings:
       distance: 125
       delay: 0.4
     murder:
+      distance: 125
+      delay: 0.3
+    theft:
       distance: 125
       delay: 0.3
 
