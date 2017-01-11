@@ -37,12 +37,32 @@
 
 **BetonQuest Integration:**
   - events
+    - [np-addbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
+    - [np-arrestplayer](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
+    - [np-clearbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
+    - [np-clearwanted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
+    - [np-setstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
   - objectives
+    - [np-bountychanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
+    - [np-npcspotted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
+    - [np-statuschanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
   - conditions
+    - [np-currentbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-currentstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-distancetojail](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-priorstats](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-seclastarrest](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-seclastescape](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
 
 **Leader Heads Support:**
-  - Jail Statistics
-  - Player Statistics
+  - [npstats-bounty](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-ttlbounty](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-arrests](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-escapes](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-murders](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-rarrests](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+  - [npstats-rescapes](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
+
 
 **Database Tables:**
   - [Arrest Records](https://github.com/Nutty101/NPC-Police/wiki/SQL_ArrestRecords)
