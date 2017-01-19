@@ -1,7 +1,7 @@
 # Worldguard Flags
 
 ### np-jailcell
-   This flag will define a region as a jailcell. This is only used to determine if a player is in a jailcell for the nighttime, or daytime bounty flags.
+   This flag will define a region as a jail cell. This is only used to determine if a player is in a jail cell for the nighttime, or daytime bounty flags.
 
 ### np-noarrest
    This flag will define a region as no arrests. The NPCs will not alert guards, and no bounties will be added in this region. This counters the config setting for **protect_only_assigned: false** in the [config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml) file.
@@ -11,7 +11,7 @@
 - I am going to work on this a bit more down the road to allow a player to fight back and not be arrested as long as the initiating player is still attacking them.
 
 ### np-mon-murder
-   This flag will flag are area so that any murders in it will not get any bounty or wanted status. Useful if you want 
+   This flag will flag are an area so that any murders in it will not get any bounty or wanted status. Useful if you want 
 to have a region for a whole area but allow a PVP pit without the guards interacting.
 
 ### np-mon-assault
@@ -21,7 +21,7 @@ to have a region for a whole area but allow a PVP pit without the guards interac
    Sets an area to auto flag users who entire it with a wanted status. This can be stacked with requiresight to only assign that status if an NPC can see the player.
 
 ### np-af-bounty
-   Sets the bounty to assign to the player when they are autoflagged in a region.
+   Sets the bounty to assign to the player when they are auto flagged in a region.
 
 ### np-af-requiresight
    Toggles if an area flagged as af (Auto flag) requires an NPC to have sight of the player.  Good for thief missions, etc
