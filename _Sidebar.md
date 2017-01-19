@@ -30,10 +30,20 @@
   - NPC guard tutorials   
 
 **Worldguard Flags:**
-  - [np-jailcell](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)
-  - [np-noarrest](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)   
-  - [np-pvpmonitored](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)   
-  - [np-theftmonitor](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags)
+  - [np-jailcell](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-jailcell)
+  - [np-noarrest](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-noarrest)   
+  - [np-monitors-pvp](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-monitors-pvp)   
+  - [np-mon-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-murder)
+  - [np-mon-assault](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-assault)
+  - [np-af](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af)
+  - [np-af-bounty](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-bounty)
+  - [np-af-requiresight](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-requiresight)
+  - [np-af-caught](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-caught)
+  - [np-bnty-damage](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-damage)
+  - [np-bnty-pvp](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-pvp)
+  - [np-bnty-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-murder)
+  - [np-bnty-escaped](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-escaped)
+  - [np-bnty-wanted](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-wanted)
 
 **BetonQuest Integration:**
   - events
