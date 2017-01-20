@@ -30,7 +30,8 @@
   * 1: I tend to place the judge/jailer in a location that both outside players and arrested players can interact with  them.
   * 2: Cells are the locations i use to set where the player will be sent to after being arrested.
   * 3: Create a method to get out, i use iron doors to ensure the NPC guards cannot get into the jail (Tend to use a set of two to ensure they do not get into the jail)
-    * If a player leaves the jail region, they will be converted to escaped and using Sentinel or sentry you can have the guards hunt them down.
+    * If a player leaves the jail region, they will be converted to escaped and using Sentinel or sentry you can have the guards hunt them down.   
+
 ![](https://www.spigotmc.org/attachments/upload_2016-4-25_22-52-28-png.127091/)
 
 
