@@ -5,10 +5,10 @@
     - [Config.yml](https://github.com/Nutty101/NPC-Police/wiki/Config.yml)
     - [JailSettings.yml](https://github.com/Nutty101/NPC-Police/wiki/JailSettings.yml)
   - Permissions
-    - [User Permissions](https://github.com/Nutty101/NPC-Police/wiki/Perms_UserCommands)
-    - [Admin Permissions](https://github.com/Nutty101/NPC-Police/wiki/Perms_AdminCommands)
-    - [Jail Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Perms_JailCommands)
-    - [World Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Perms_WorldCommands)
+    - [User Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#user-permissions)
+    - [Admin Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#admin-permissions)
+    - [World Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#world-setting-permissions)
+    - [NPC Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#npc-configuration-permissions)
 
 **Command References:**
   - [User Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_Users)
