@@ -66,7 +66,21 @@
 |Permission Name| Default | Description |
 |-----|-----|-----|
 |npcpolice.settings.times.jailed| None | Ability to change the bounty changed per second while jailed |
-|npcpolice.settings.times.jailed| None | Ability to change the bounty changed per second while jailed |
-|npcpolice.settings.times.jailed| None | Ability to change the bounty changed per second while jailed |
+|npcpolice.settings.times.escaped| None | Ability to change the bounty changed per second while escaped|
+|npcpolice.settings.times.wanted| None | Ability to change the bounty changed per second while wanted |
+|npcpolice.settings.times.cellday| None | Ability to change the bounty changed per second while out of a cell in the day |
+|npcpolice.settings.times.cellnight| None | Ability to change the bounty changed per second while out of a cell at night |
+
+
+### NPC Configuration Permissions:
+|Permission Name| Default | Description |
+|-----|-----|-----|
+|npcpolice.npc.info| None | Access to show information about an NPC |
+|npcpolice.npc.stick| None | Access to get the NPC stick for quicker NPC configuration|
+|npcpolice.npc.guard| None | Access to set the guard option |
+|npcpolice.npc.losattack| None | Access to set the line of sight attack option |
+|npcpolice.npc.pvp| None | Access to set the NPC PVP monitor setting |
+|npcpolice.npc.distance| None | Access to set the NPC distance to alert guards |
+|npcpolice.npc.minbounty| None | Access to set the NPC minimum bounty before a guard sets users to wanted |
 
 
