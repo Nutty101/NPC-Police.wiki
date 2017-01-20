@@ -1,3 +1,5 @@
+# THE DOCUMENTATION IS NOT COMPLETED YET (SORRY). 
+
 [![NPC Police Spigot Link](http://www.livecar.net/random/NPCPolice_logo.png)](https://www.spigotmc.org/resources/npc-police.9553/) 
 
 ## About the plugin:
