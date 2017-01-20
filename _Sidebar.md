@@ -47,22 +47,22 @@
 
 **BetonQuest Integration:**
   - events
-    - [np-addbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
-    - [np-arrestplayer](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
-    - [np-clearbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
-    - [np-clearwanted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
-    - [np-setstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events)
+    - [np-addbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-addbounty)
+    - [np-arrestplayer](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-arrestplayer)
+    - [np-clearbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-clearbounty)
+    - [np-clearwanted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-clearwanted)
+    - [np-setstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-setstatus)
   - objectives
-    - [np-bountychanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
-    - [np-npcspotted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
-    - [np-statuschanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives)
+    - [np-bountychanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives#np-bountychanged)
+    - [np-npcspotted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives#np-npcspotted)
+    - [np-statuschanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives#np-statuschanged)
   - conditions
-    - [np-currentbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
-    - [np-currentstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
-    - [np-distancetojail](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
-    - [np-priorstats](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
-    - [np-seclastarrest](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
-    - [np-seclastescape](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions)
+    - [np-currentbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-currentbounty)
+    - [np-currentstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-currentstatus)
+    - [np-distancetojail](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-distancetojail)
+    - [np-priorstats](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-priorstatus)
+    - [np-seclastarrest](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-seclastarrest)
+    - [np-seclastescape](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-seclastescape)
 
 **Leader Heads Support:**
   - [npstats-bounty](https://github.com/Nutty101/NPC-Police/wiki/LeaderHeads-PlayerStats)
