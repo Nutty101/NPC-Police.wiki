@@ -25,7 +25,7 @@
     - [Command defaults](https://github.com/Nutty101/NPC-Police/wiki/Commands_CommandDefaults)
 
 **Tutorials:**
-  - Basic jail tutorial   
+  - [Basic jail tutorial](https://github.com/Nutty101/NPC-Police/wiki/Tutorial_Basic)
   - Advanced jail tutorial   
   - NPC guard tutorials   
 
