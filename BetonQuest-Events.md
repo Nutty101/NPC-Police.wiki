@@ -34,7 +34,7 @@
 `np-clearwanted`   
 ***
 
-## np-returnlockedinventory
+## np-returnlockedinv
 **Description:**  
 `Returns any inventory that the user might have locked up by the plugin to the player`   
 **Usage:**   
