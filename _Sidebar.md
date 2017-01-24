@@ -50,7 +50,9 @@
     - [np-addbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-addbounty)
     - [np-arrestplayer](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-arrestplayer)
     - [np-clearbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-clearbounty)
+    - [np-clearlockedinv](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-clearlockedinv)
     - [np-clearwanted](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-clearwanted)
+    - [np-returnlockedinv](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-returnlockedinv)
     - [np-setstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Events#np-setstatus)
   - objectives
     - [np-bountychanged](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Objectives#np-bountychanged)
@@ -60,6 +62,7 @@
     - [np-currentbounty](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-currentbounty)
     - [np-currentstatus](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-currentstatus)
     - [np-distancetojail](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-distancetojail)
+    - [np-haslockedinv](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-haslockedinv)
     - [np-priorstats](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-priorstatus)
     - [np-seclastarrest](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-seclastarrest)
     - [np-seclastescape](https://github.com/Nutty101/NPC-Police/wiki/BetonQuest-Conditions#np-seclastescape)
