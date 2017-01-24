@@ -71,6 +71,12 @@
 |npcpolice.settings.times.cellday| None | Ability to change the bounty changed per second while out of a cell in the day |
 |npcpolice.settings.times.cellnight| None | Ability to change the bounty changed per second while out of a cell at night |
 
+### Inventory Management
+|Permission Name| Default | Description |
+|-----|-----|-----|
+|npcpolice.settings.inventory.arrest| None | Ability to change the settings for taking inventory on arrest|
+|npcpolice.settings.inventory.escape| None | Ability to change the settings for taking inventory on escape|
+|npcpolice.settings.inventory.free| None | Ability to change the settings for taking inventory on free|
 
 ### NPC Configuration Permissions:
 |Permission Name| Default | Description |
