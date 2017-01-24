@@ -19,6 +19,13 @@
 `np-distancetojail 50`  -- True if the user is more than 49 blocks away from a jail
 ***
 
+## np-haslockedinv
+**Description:**   
+`Test to see if a player has inventory in lockup with the plugin.`   
+**Usage:**   
+`np-haslockedinv` 
+***
+
 ## np-priorstatus
 **Description:**   
 `Test to see if a player had a prior status of {value}.  Valid values are WANTED, ESCAPED, ARRESTED, JAILED, FREE`   
