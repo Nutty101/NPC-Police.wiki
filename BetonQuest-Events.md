@@ -20,11 +20,25 @@
 `np-clearbounty`
 ***
 
+## np-clearlockedinv
+**Description:**  
+`Clears any inventory that the user might have locked up by the plugin, aka they cannot get it back`   
+**Usage:**   
+`np-clearlockedinv`   
+***
+
 ## np-clearwanted
 **Description:**  
 `Clears the list of reasons a user is wanted. Does not clear the bounty or status.`   
 **Usage:**   
 `np-clearwanted`   
+***
+
+## np-returnlockedinventory
+**Description:**  
+`Returns any inventory that the user might have locked up by the plugin to the player`   
+**Usage:**   
+`np-returnlockedinv`   
 ***
 
 ## np-setstatus
