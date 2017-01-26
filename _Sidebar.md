@@ -9,6 +9,8 @@
     - [Admin Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#admin-permissions)
     - [World Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#world-setting-permissions)
     - [NPC Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#npc-configuration-permissions)
+  - Known Issues
+    - [Sentinel Issues](https://github.com/Nutty101/NPC-Police/wiki/Sentinel-issues)
 
 **Command References:**
   - [User Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_Users)
