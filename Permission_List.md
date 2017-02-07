@@ -1,6 +1,10 @@
 ### User Permissions:
 |Permission Name| Default | Description |
 |-----|-----|-----|
+|npcpolice.gui.interact| None | Ability to interact with the GUI |
+
+|Permission Name| Default | Description |
+|-----|-----|-----|
 |npcpolice.stats.*| None | Access to all commands under stats |
 |npcpolice.stats.mystats| None | Shows information about the user to them in chat |
 |npcpolice.stats.mybounty| None | Allows users to pay their own fines (Command or GUI) |
