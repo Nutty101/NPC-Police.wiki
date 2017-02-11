@@ -39,6 +39,7 @@
   - [np-mon-assault](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-assault)
   - [np-af](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af)
   - [np-af-bounty](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-bounty)
+  - [np-af-cooldown](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-cooldown)
   - [np-af-requiresight](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-requiresight)
   - [np-af-caught](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-caught)
   - [np-bnty-damage](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-damage)
