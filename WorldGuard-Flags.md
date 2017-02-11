@@ -23,6 +23,9 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 ### np-af-bounty
    Sets the bounty to assign to the player when they are auto flagged in a region.
 
+### np-af-cooldown
+   Sets the interval at which the bounty can be applied to a player.
+
 ### np-af-requiresight
    Toggles if an area flagged as af (Auto flag) requires an NPC to have sight of the player.  Good for thief missions, etc
 
