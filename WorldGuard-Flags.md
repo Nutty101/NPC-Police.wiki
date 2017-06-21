@@ -17,6 +17,9 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 ### np-mon-assault
    Sets an area to not be monitored for assaults. NPC guards will not react to anyone assaulting NPCs here.
 
+### np-regionguard
+   This region will become the guard. All actions will be recorded as if an NPC guard had sight of the event.
+
 ### np-af
    Sets an area to auto flag users who entire it with a wanted status. This can be stacked with requiresight to only assign that status if an NPC can see the player.
 
@@ -47,3 +50,5 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 ### np-bnty-wanted
    How much bounty to add or subtract per second when a user has a status of wanted in the region. Overrides all other defaults
 
+### np-bnty-max
+   The maximum allowed bounty size this region will allow to be assessed. Overrides all other defaults
