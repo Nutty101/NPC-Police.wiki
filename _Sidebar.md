@@ -37,6 +37,7 @@
   - [np-monitors-pvp](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-monitors-pvp)   
   - [np-mon-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-murder)
   - [np-mon-assault](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-assault)
+  - [np-regionguard](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-regionguard)
   - [np-af](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af)
   - [np-af-bounty](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-bounty)
   - [np-af-cooldown](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-cooldown)
@@ -47,6 +48,7 @@
   - [np-bnty-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-murder)
   - [np-bnty-escaped](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-escaped)
   - [np-bnty-wanted](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-wanted)
+  - [np-bnty-max](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-max)
 
 **BetonQuest Integration:**
   - events
