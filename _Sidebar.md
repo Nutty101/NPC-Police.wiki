@@ -11,6 +11,8 @@
     - [NPC Setting Permissions](https://github.com/Nutty101/NPC-Police/wiki/Permission_List#npc-configuration-permissions)
   - Known Issues
     - [Sentinel Issues](https://github.com/Nutty101/NPC-Police/wiki/Sentinel-issues)
+  - Change Log
+    - [Change Log](https://github.com/Nutty101/NPC-Police/wiki/Change-Log)
 
 **Command References:**
   - [User Commands](https://github.com/Nutty101/NPC-Police/wiki/Commands_Users)
