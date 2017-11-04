@@ -2,6 +2,8 @@
 **Fixes:**   
 * ***Wanted Status***
    * `When a player reached 0 bounty and they had a status of wanted, they would stay wanted. This has been fixed.`   
+* ***Language File***
+   * `World and Jail settings showed maxdistance vs minbounty. So you never saw the correct setting.`   
 
 **Changes:**   
 
