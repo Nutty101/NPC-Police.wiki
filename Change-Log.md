@@ -6,6 +6,8 @@
    * `World and Jail settings showed maxdistance vs minbounty. So you never saw the correct setting.`   
 * ***Group Setting Commands***
    * `The group commands did not allow setting to blank, this is now the way to disable them from being used.`   
+* ***Configuration Saves***
+   * `NPC Defaults for LOS attack were not getting saved upon the server shutting down.`   
 
 **Changes:**   
 
