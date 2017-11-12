@@ -53,7 +53,8 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 ### np-bnty-max
    The maximum allowed bounty size this region will allow to be assessed. Overrides all other defaults
 
-Version: 2.1.1+
+# Version: 2.1.1+
+
 ### np-deny-wntmin
    Denies entry into this if a player has a wanted level below this setting.
 
