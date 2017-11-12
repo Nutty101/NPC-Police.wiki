@@ -52,3 +52,26 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 
 ### np-bnty-max
    The maximum allowed bounty size this region will allow to be assessed. Overrides all other defaults
+
+Version: 2.1.1+
+### np-deny-wntmin
+   Denies entry into this if a player has a wanted level below this setting.
+
+### np-deny-wntmax
+   Denies entry into this if a player has a wanted level above this setting.
+
+### np-npc-wanted
+   Any NPC killed in this zone will award this wanted setting, does not override an NPC with specific settings
+
+### np-kick-type
+   Sets the kick type for this region (onArrest-Server, OnArrest-World, OnChange-Server, OnChange-World)
+
+### np-kick-location
+   Sets the location to kick a user out to [ServerName or WorldName]
+
+### np-wanted-change
+   If the users wanted level is lower than this setting, it will auto bring them up to this level
+
+### np-wanted-force
+   Forces the users wanted level to the setting, no matter their current setting
+
