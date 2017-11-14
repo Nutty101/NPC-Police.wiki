@@ -19,6 +19,10 @@
 * ***COMMANDS***
    * **setwanted** `This command allows you to set the users current wanted level. Valid values are NONE,MINIMUM, LOW, MEDIUM, HIGH`   
    * **sendlocation** `This command allows you to configure the forced send location when a user falls outside the minimum, and maximum wanted levels configured`   
+   * **kicktype** `Sets the action type and destination for kicking a user. Valid values are onchange-server, onchange-world, onarrest-server, onarrest-world.`   
+   * **setminwanted** `Sets the lower end of the wanted range allowed in the world, or server.`   
+   * **setmaxwanted** `Sets the upper end of the wanted range allowed in the world, or server.`   
+
 
 
 
