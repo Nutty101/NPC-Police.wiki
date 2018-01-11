@@ -88,7 +88,7 @@
   - Classes:   
     - [PlayerManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
     - [JailManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
-    - [Manager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
+    - [API](https://github.com/Nutty101/NPC-Police/wiki/API)
   - Events:
     - [BountyChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
     - [NPCAssaultEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
