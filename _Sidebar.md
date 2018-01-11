@@ -86,9 +86,9 @@
 **API Classes & Methods**   
   - [Usage Example](https://github.com/Nutty101/NPC-Police/wiki/API)   
   - Classes:   
+    - [API](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
     - [PlayerManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
     - [JailManager](https://github.com/Nutty101/NPC-Police/wiki/API-Manager)
-    - [API](https://github.com/Nutty101/NPC-Police/wiki/API)
   - Events:
     - [BountyChangedEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
     - [NPCAssaultEvent](https://github.com/Nutty101/NPC-Police/wiki/API-Events)
