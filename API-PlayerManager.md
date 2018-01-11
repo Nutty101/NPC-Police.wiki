@@ -1,5 +1,4 @@
 # Documentation
-
 PlayerManager is a class that provides the ability to read, or modify many of the players settings inside of NPCPolice.
 
  * **Author:** Sir_Nutty (Bruce Johnson)
@@ -119,7 +118,9 @@ This method provides the ability to clear the users wanted level<br>
 
 This method provides the ability to add a new item to the users wanted reasons<br>
 
- * **Parameters:** `wantedInfo` — Pass a wanted_information object to append to the users wanted reasons
+ * **Parameters:** `wantedInfo` — Pass a wanted_information object to append to the users wanted
+
+     reasons
 
      <p>
  * **Since:** 2.1.1
@@ -130,7 +131,9 @@ This method provides the ability to add a new item to the users wanted reasons<b
 
 This method provides access to the users last date/time being arrested<br>
 
- * **Returns:** <code>Date</code> returns a date object referencing the last system date that the user was arrested
+ * **Returns:** <code>Date</code> returns a date object referencing the last
+
+     system date that the user was arrested
 
      <p>
  * **Since:** 2.1.1
@@ -141,7 +144,9 @@ This method provides access to the users last date/time being arrested<br>
 
 This method provides access to the users last date/time they escaped<br>
 
- * **Returns:** <code>Date</code> returns a date object referencing the last system date that the user escaped
+ * **Returns:** <code>Date</code> returns a date object referencing the last
+
+     system date that the user escaped
 
      <p>
  * **Since:** 2.1.1
@@ -168,9 +173,13 @@ This method will return a users locked up inventory. This is items that were con
 
 This method will clear a users locked up inventory. This is items that were confiscated at the time of arrest.
 
- * **Returns:** <code>true</code> The player has items currently locked up in the jails inventory system<br>
+ * **Returns:** <code>true</code> The player has items currently locked up in the
 
-     <code>false</code> The player has no items pending in the jails inventory system
+     jails inventory system<br>
+
+     <code>false</code> The player has no items pending in the jails
+
+     inventory system
  * **Since:** 2.1.1
 
      <p>
@@ -204,11 +213,13 @@ This method will release a player from jail
 
 This method will return the number of bounty currently being awarded to this player per second<br> <strong>Negative numbers are lowering the users bounty, where as positive are adding onto it</strong>
 
+ * **Returns:** <code>Double</code> Returns the number of bounty currently being
+
+     awarded/subtracted per second to this player
  * **Since:** 2.1.1
 
      <p>
 
 ## `public Double getBountPerSecond()`
 
- * **Parameters:** `player` — <p>
  * **Deprecated**
