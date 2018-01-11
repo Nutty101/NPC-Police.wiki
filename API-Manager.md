@@ -1,7 +1,5 @@
 # Documentation
 
-## `public class API`
-
 API is class that allows custom communication with the NPCPolice plugin from your own plugins. This allows further expansion of the plugin without the need to modify the base plugin itself. It also ensures that your customization points do not break, based on changes that I do to the plugin internally down the road.
 
  * **Author:** Sir_Nutty (Bruce Johnson)
