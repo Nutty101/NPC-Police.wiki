@@ -34,7 +34,7 @@
   - NPC guard tutorials   
 
 **Placeholders:**
-  - [npcpolice_user_ttl_arrests](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_bounty)
+  - [npcpolice_user_bounty](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_bounty)
   - [npcpolice_user_totalbounty](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_totalbounty)
   - [npcpolice_user_status](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_status)
   - [npcpolice_user_prior](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_prior)
