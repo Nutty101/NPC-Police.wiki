@@ -34,17 +34,17 @@
   - NPC guard tutorials   
 
 **Placeholders:**
-  - [npcpolice_user_ttl_arrests](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_bounty)
-  - [npcpolice_user_totalbounty](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_totalbounty)
-  - [npcpolice_user_status](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_status)
-  - [npcpolice_user_prior](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_prior)
-  - [npcpolice_user_jailtime](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_jailtime)
-  - [npcpolice_user_jail](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_jail)
-  - [npcpolice_user_ttl_arrests](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_ttl_arrests)
-  - [npcpolice_user_ttl_murders](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_ttl_murders)
-  - [npcpolice_user_ttl_escapes](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_ttl_escapes)
-  - [npcpolice_user_lst_arrest](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_lst_arrest)
-  - [npcpolice_user_lst_escape](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#user_lst_escape)
+  - [npcpolice_user_ttl_arrests](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_bounty)
+  - [npcpolice_user_totalbounty](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_totalbounty)
+  - [npcpolice_user_status](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_status)
+  - [npcpolice_user_prior](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_prior)
+  - [npcpolice_user_jailtime](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_jailtime)
+  - [npcpolice_user_jail](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_jail)
+  - [npcpolice_user_ttl_arrests](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_ttl_arrests)
+  - [npcpolice_user_ttl_murders](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_ttl_murders)
+  - [npcpolice_user_ttl_escapes](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_ttl_escapes)
+  - [npcpolice_user_lst_arrest](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_lst_arrest)
+  - [npcpolice_user_lst_escape](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_lst_escape)
 
 
 **Worldguard Flags:**
