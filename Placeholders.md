@@ -1,10 +1,10 @@
 #Place holder support
 
-### npcpolice_user_ttl_arrests
-   Displays the total # of arrests that a play has incurred. 
+### npcpolice_user_bounty
+   Displays the users current bounty
 
 ### npcpolice_user_totalbounty
-   Displays the user's bounty
+   Displays the user's lifetime bounty
 
 ### npcpolice_user_status
    Displays the players current status.
