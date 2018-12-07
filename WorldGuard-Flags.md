@@ -55,6 +55,9 @@ to have a region for a whole area but allow a PVP pit without the guards interac
 
 # Version: 2.1.1+
 
+### np-extendedjail
+   This defines a region as a jail, even though it may not be assigned specifically to a jail.
+
 ### np-deny-wntmin
    Denies entry into this if a player has a wanted level below this setting.
 
