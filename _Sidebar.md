@@ -46,25 +46,12 @@
   - [npcpolice_user_lst_arrest](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_lst_arrest)
   - [npcpolice_user_lst_escape](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_lst_escape)
 
-
 **Worldguard Flags:**
-  - [np-jailcell](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-jailcell)
-  - [np-noarrest](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-noarrest)   
-  - [np-monitors-pvp](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-monitors-pvp)   
-  - [np-mon-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-murder)
-  - [np-mon-assault](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-mon-assault)
-  - [np-regionguard](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-regionguard)
-  - [np-af](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af)
-  - [np-af-bounty](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-bounty)
-  - [np-af-cooldown](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-cooldown)
-  - [np-af-requiresight](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-requiresight)
-  - [np-af-caught](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-af-caught)
-  - [np-bnty-damage](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-damage)
-  - [np-bnty-pvp](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-pvp)
-  - [np-bnty-murder](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-murder)
-  - [np-bnty-escaped](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-escaped)
-  - [np-bnty-wanted](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-wanted)
-  - [np-bnty-max](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#np-bnty-max)
+  - [Jail Configuration Flags](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#jail-configuration-flags)
+  - [Bounty Flags](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#Bounty-Flags)   
+  - [Wanted Level Flags](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#Wanted-Level-Flags)   
+  - [Activity Flags](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#Activity-Flags)
+  - [Wanted Status Flags](https://github.com/Nutty101/NPC-Police/wiki/WorldGuard-Flags#anted-Status-Flags)
 
 **BetonQuest Integration:**
   - events
