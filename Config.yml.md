@@ -1,4 +1,3 @@
-```   
 #################################################
 # General settings for the plugin
 #################################################
@@ -17,22 +16,4 @@ database:
   password: password
   table_prefix: npcpolice
 
-#################################################
-# GUI Configuration
-#################################################
-gui_menu_blocks:
-  player_payment_menuitem: GOLD_INGOT
-  pay_others_menuitem: IRON_FENCE
-  list_wanted_menuiten: REDSTONE
-  list_escaped_menuitem: PAPER
-  close_menu_menuitem: REDSTONE_BLOCK
 
-#################################################
-# Detection Settings
-#################################################
-detection_sound_levels:
-  chest: 1
-  frame: 1
-  wood_floor: 1
-  stone_floor: 1
-  wool_floor: 0.1
