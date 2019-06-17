@@ -6,7 +6,7 @@ For the sake of this tutorial, let's make a new english language file with chang
 ```
 language: en_def
 ```
-Change the language setting to en_us, and the plugin upon reloading the plugin will look in {plugins/NPC_Police/Languages} for a file named *en_us-npcpolice.yml*.  
+Change the language setting to en_us, and upon reloading the plugin will look in {plugins/NPC_Police/Languages} for a file named *en_us-npcpolice.yml*.  
 ```
 language: en_us
 ```
