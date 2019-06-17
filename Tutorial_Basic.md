@@ -1,7 +1,7 @@
 * Download the latest version of the plugin and place it into your plugins folder.
 * Start the server, it will auto-create a default config (plugins/jailer/config.yml)
 * Edit the file and setup the worlds (or copy the default for each that you want the plugin to function in)
-* Using a permissions plugin, make sure you have the three groups that are in the config (Defaults: WANTEDCRIMINALS, JAILED, FUGITIVES)
+* Using a permissions plugin, I will by default add users to the following groups (Defaults: WANTEDCRIMINALS, JAILED, FUGITIVES)
 * Create a worldguard region covering your jail area
   * /region create tutorialjail
 * Create a jail /np createjail {short name} {region name} {Display Name}
@@ -12,19 +12,15 @@
   * Click on the X inside the menu option. It should turn to a checkmark. That person now accepts right clicking.   
 * Create an NPC outside the jail
   * equip them with a weapon
-  * For sentry use the following commands:
-    * /trait sentry
-    * type /sentry target add group:WANTEDCRIMINALS
-    * type /sentry target add group:FUGITIVES
-  * For Sentinel use the following commands:
+  * Via sentinel use the following commands:
     * /trait sentinel
-    * /sentinel addtarget group:WANTEDCRIMINALS
-    * /sentinel addtarget group:FUGITIVES
-  * type /np npc and check the box for guard, should show a checkmark now
+  * type /np npc 
+    * Check the box for guard, should show a checkmark now
+    * Check the box for LOS Attack
 
 * create another NPC to attack within 25 blocks of the guard
-  * Attack it, and you should see a warning or bounty. The Guard should start attacking once your harm the NPC enough.
-  * When in jail, right click the NPC you created in there and a menu should come up.
+  * Attack it, and you should see a warning or bounty. The Guard should start attacking once you harm the NPC enough.
+  * When in jail, right-click the NPC you created in there and a menu should come up.
 
 * Quick visual layout of a simple jail.
   * 1: I tend to place the judge/jailer in a location that both outside players and arrested players can interact with  them.
