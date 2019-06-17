@@ -1,10 +1,10 @@
 ### Language File Usage in my plugins:
-The language files for most of my plugins look rather complex but in essense, they are not that hard to manage. They offer the ability to change the entire interface without modifying any code.
+The language files for most of my plugins look rather complex but in essence, they are not that hard to manage. They offer the ability to change the entire interface without modifying any code.
 
 By default, the plugin will utilize the en_def language file. This file is overwritten every time the plugin starts up. This is to ensure that the plugin always has the correct language to function in the event of an update. When you want to make changes to the languages that can persist over multiple updates, just create a new file and populate only the lines that you want to change. I will revert to the en_def file for all other lines.
 
 ### Allowing for custom messages:
-For the sake of this tutorial, let's make a new english language file with changes that we want on our server. The first thing you want to do is open the *config.yml* file inside the plugin's folder {plugins/NPC_Police/config.yml}.
+For the sake of this tutorial, let's make a new English language file with changes that we want on our server. The first thing you want to do is open the *config.yml* file inside the plugin's folder {plugins/NPC_Police/config.yml}.
 ```
 language: en_def
 ```
@@ -27,7 +27,7 @@ warning_message: [<npc.name>] hit me again <player.name> and I will call for the
 broadcast_attack_noguards: [<npc.name>] Someone help me! <player.name> is attacking me!
 ```
 
-In the new language file {plugins/NPC_Police/Languages/en_us-npcpolice.yml} let's paste the lines below (the formatted messages with the json encoding).
+In the new language file {plugins/NPC_Police/Languages/en_us-npcpolice.yml} let's paste the lines below (the formatted messages with the JSON encoding).
 
 ```
 npc_messages:
