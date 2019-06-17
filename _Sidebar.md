@@ -32,6 +32,7 @@
   - [Basic jail tutorial](https://github.com/Nutty101/NPC-Police/wiki/Tutorial_Basic)
   - Advanced jail tutorial   
   - NPC guard tutorials   
+  - [Language Files](https://github.com/Nutty101/NPC-Police/wiki/languages)
 
 **Placeholders:**
   - [npcpolice_user_bounty](https://github.com/Nutty101/NPC-Police/wiki/Placeholders#npcpolice_user_bounty)
