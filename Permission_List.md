@@ -22,7 +22,20 @@
 |npcpolice.lists.escaped| None | Allows the user to show users who escaped jail (Command or GUI) |
 |npcpolice.lists.jailed| None |  Allows the user to show users who are in jail (Command or GUI) |
    
+|Permission Name| Default | Description |
+|-----|-----|-----|
+|npcpolice.bypass.*| None | Immune to all reactions from this plugin. |
+|npcpolice.bypass.kick| None | Allows the user to show users who are wanted (Command or GUI)|
+|npcpolice.bypass.arrest| None | Blocks the player from being arrested|
+|npcpolice.bypass.assault.npc| None | Blocks any reaction from assaulting NPC's|
+|npcpolice.bypass.assault.player| None | Blocks reactions from assaulting Players|
+|npcpolice.bypass.assault.entity| None | Blocks reactions from assaulting Entites|
+|npcpolice.bypass.murder.npc| None | Blocks reactions for murdering an NPC|
+|npcpolice.bypass.murder.player| None | Blocks reactions for the murder of a player|
+|npcpolice.bypass.murder.entity| None | Blocks reactions for the murder of entities|
+
    
+
 ### Admin Permissions:
 |Permission Name| Default | Description |
 |-----|-----|-----|
@@ -92,5 +105,7 @@
 |npcpolice.npc.pvp| None | Access to set the NPC PVP monitor setting |
 |npcpolice.npc.distance| None | Access to set the NPC distance to alert guards |
 |npcpolice.npc.minbounty| None | Access to set the NPC minimum bounty before a guard sets users to wanted |
+
+
 
 
