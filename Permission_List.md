@@ -2,6 +2,7 @@
 |Permission Name| Default | Description |
 |-----|-----|-----|
 |npcpolice.gui.interact| None | Ability to interact with the GUI |
+|npcpolice.gui.command| None | Ability to interact with the GUI via command|
 
 |Permission Name| Default | Description |
 |-----|-----|-----|
